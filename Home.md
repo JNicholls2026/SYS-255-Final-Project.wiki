@@ -1,6 +1,6 @@
 # SYS-255 Final Project: Minecraft Server Scripting + Exploitation
 
-### Harrison Bogard, James Nicholls, William Swearingin
+### Harrison Northrup, James Nicholls, William Swearingin
 
 ## Description
 
